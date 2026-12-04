@@ -1,0 +1,3 @@
+# O build só precisa do Dockerfile; isto evita mandar o Benchmark, o cache do Maven e os bancos do CodeQL
+*
+!Dockerfile

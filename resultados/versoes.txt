@@ -1,0 +1,9 @@
+Data de preparo: 2026-11-23 18:20
+Sistema: Nobara Linux 44 | kernel 6.18.60-204.lts.nobara.fc44.x86_64
+OWASP Benchmark commit: 10dfcc54ad02dcfcb358b0ba4a0fef8c919a6d17
+Ollama: ollama version is 0.40.17
+Modelo: qwen2.5-coder:7b    dae161e27b0e    4.7 GB    3 minutes ago    
+Java: openjdk version "17.0.21.1" 2026-11-17
+Maven: Apache Maven 3.6.3
+Semgrep: 1.186.0
+CodeQL: 2.27.5

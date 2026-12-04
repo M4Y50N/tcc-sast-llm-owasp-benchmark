@@ -1,0 +1,4 @@
+ferramenta_A,ferramenta_B,casos,so_A_acerta,so_B_acerta,p_valor
+semgrep,codeql,2740,220,392,3.462e-12
+semgrep,llm,2740,639,174,3.687e-63
+codeql,llm,2740,676,39,4.368e-151

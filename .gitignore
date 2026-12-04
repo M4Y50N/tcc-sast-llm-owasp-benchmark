@@ -1,0 +1,5 @@
+experimento/BenchmarkJava/
+experimento/resultados/
+experimento/codeql-db/
+__pycache__/
+*.pyc
